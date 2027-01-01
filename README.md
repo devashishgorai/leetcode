@@ -280,6 +280,7 @@ Happy Coding! 🚀
 | [0069-sqrtx](https://github.com/devashishgorai/leetcode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/devashishgorai/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/devashishgorai/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/devashishgorai/leetcode/tree/master/0278-first-bad-version) |
 ## Geometry
 |  |
 | ------- |
@@ -427,4 +428,8 @@ Happy Coding! 🚀
 | ------- |
 | [0175-combine-two-tables](https://github.com/devashishgorai/leetcode/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/devashishgorai/leetcode/tree/master/0197-rising-temperature) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/devashishgorai/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
